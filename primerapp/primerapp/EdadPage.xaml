@@ -1,0 +1,31 @@
+﻿<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="primerapp.EdadPage">
+
+    <StackLayout Padding="25" Spacing="15" BackgroundColor="Aqua">
+
+        <Frame BackgroundColor="WhiteSmoke" 
+               Padding="24" 
+               CornerRadius="10">
+            <Label Text="🥲 Detector de lo jodido que estás según tu edad" 
+                   HorizontalTextAlignment="Center" 
+                   TextColor="Black" 
+                   FontSize="22"/>
+        </Frame>
+
+        <Entry x:Name="EdadEntry" 
+               Placeholder="Escribe tu edad aquí" 
+               Keyboard="Numeric" />
+
+        <Button Text="Presiona para saber"
+                BackgroundColor="#718093"
+                TextColor="White"
+                Clicked="VerificarEdad_Clicked" />
+
+        <Label x:Name="ResultadoLabel" 
+               FontSize="Large" 
+               HorizontalTextAlignment="Center"
+               TextColor="DarkRed" />
+
+    </StackLayout>
+</ContentPage>

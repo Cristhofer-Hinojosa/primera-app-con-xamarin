@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="primerapp.MainPage">
+
+    <StackLayout Padding="30" Spacing="20" VerticalOptions="CenterAndExpand" BackgroundColor="LightSteelBlue">
+        <!-- 🖼️ Imagen al inicio -->
+        <Image Source="https://i.pinimg.com/originals/ee/8e/4e/ee8e4edcfb9d05dead944283518b4cf9.png" 
+               Aspect="AspectFit"
+               WidthRequest="200"/>
+        <!-- cambia por el nombre de tu imagen -->
+            <Label Text="🔐 Iniciar Sesión"
+               FontSize="28"
+               HorizontalTextAlignment="Center"
+               FontAttributes="Bold"
+               TextColor="Black" />
+
+        <Entry x:Name="UsuarioEntry"
+               Placeholder="Usuario"
+               PlaceholderColor="Gray"
+               TextColor="Black"
+               BackgroundColor="White"
+               FontSize="18" />
+
+        <Entry x:Name="PasswordEntry"
+               Placeholder="Contraseña"
+               IsPassword="True"
+               PlaceholderColor="Gray"
+               TextColor="Black"
+               BackgroundColor="White"
+               FontSize="18" />
+
+        <Button Text="Entrar"
+                BackgroundColor="#3498DB"
+                TextColor="White"
+                FontSize="18"
+                CornerRadius="12"
+                FontAttributes="Bold"
+                Clicked="Entrar_Clicked" />
+
+        <Label x:Name="MensajeLabel"
+               Text=""
+               FontSize="16"
+               TextColor="Red"
+               HorizontalTextAlignment="Center" />
+
+    </StackLayout>
+
+</ContentPage>

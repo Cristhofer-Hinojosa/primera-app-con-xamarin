@@ -1,0 +1,16 @@
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\bin\Debug\netstandard2.0\primerapp.deps.json
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\bin\Debug\netstandard2.0\primerapp.dll
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\bin\Debug\netstandard2.0\ref\primerapp.dll
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\bin\Debug\netstandard2.0\primerapp.pdb
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\primerapp.csproj.AssemblyReference.cache
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\primerapp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\App.xaml.g.cs
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\MainPage.xaml.g.cs
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\primerapp.AssemblyInfoInputs.cache
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\primerapp.AssemblyInfo.cs
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\primerapp.csproj.CoreCompileInputs.cache
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\XamlC.stamp
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\primerapp.dll
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\refint\primerapp.dll
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\primerapp.pdb
+C:\Users\nanci\source\repos\primerapp\primerapp\primerapp\obj\Debug\netstandard2.0\EdadPage.xaml.g.cs
